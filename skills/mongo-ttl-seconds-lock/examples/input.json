@@ -1,0 +1,5 @@
+{
+  "spec": "note ttl seconds 86400",
+  "anchor": "ttl seconds",
+  "draft": "Expire after ttl seconds 86400."
+}
